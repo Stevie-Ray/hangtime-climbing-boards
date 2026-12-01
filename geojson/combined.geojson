@@ -50117,6 +50117,54 @@
     },
     {
       "type": "Feature",
+      "id": "5448f766-d863-40f3-8d4f-bbea25542a5d",
+      "properties": {
+        "id": "5448f766-d863-40f3-8d4f-bbea25542a5d",
+        "gym_uuid": "5448f766-d863-40f3-8d4f-bbea25542a5d",
+        "address": "7314 Grove rd",
+        "city": "Frederick ",
+        "country": "USA",
+        "countryCode": null,
+        "postal_code": "21704",
+        "latitude": 39.38945418179862,
+        "longitude": -77.4131276711636,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "2ad3a3cb-c971-4aea-8300-b8cc01f49b41",
+            "wall_uuid": "2ad3a3cb-c971-4aea-8300-b8cc01f49b41",
+            "gym_uuid": "5448f766-d863-40f3-8d4f-bbea25542a5d",
+            "name": "OG Kilter Board",
+            "product_name": "Kilter Board Original",
+            "product_layout_uuid": "10",
+            "is_adjustable": 0,
+            "min_angle": null,
+            "max_angle": null,
+            "angle_increments": 5,
+            "angle": 50,
+            "serial_number": "K000746",
+            "accumulated_hold_set_value": 3,
+            "is_listed": 1,
+            "created_at": "2026-11-30 17:25:42.18424Z"
+          }
+        ],
+        "title": "The Boulder Yard",
+        "description": "Kilter Board at The Boulder Yard",
+        "marker-color": "#ED1D24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4131276711636,
+          39.38945418179862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "04f4500e-03be-4d57-987e-0674b34eff00",
       "properties": {
         "id": "04f4500e-03be-4d57-987e-0674b34eff00",
