@@ -589,8 +589,8 @@
         "username": "GripBouldering",
         "latitude": 39.10824,
         "longitude": -108.63741,
-        "title": "Grip Bouldering",
-        "description": "Grasshopper Board at Grip Bouldering",
+        "title": "Grip Boulderingo",
+        "description": "Grasshopper Board at Grip Boulderingo",
         "marker-color": "#00EAFF"
       },
       "geometry": {
@@ -2646,6 +2646,54 @@
         "coordinates": [
           -121.9666,
           36.97181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "6c0b641f-2cf0-4903-a901-701e7be5527c",
+      "properties": {
+        "id": "6c0b641f-2cf0-4903-a901-701e7be5527c",
+        "gym_uuid": "6c0b641f-2cf0-4903-a901-701e7be5527c",
+        "address": "2900 Alemany Blvd",
+        "city": "San Francisco",
+        "country": "USA",
+        "countryCode": null,
+        "postal_code": "94112",
+        "latitude": 37.712234131726106,
+        "longitude": -122.4528593288364,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "59eaeaf8-15f0-4835-9a79-7ce0737a41ab",
+            "wall_uuid": "59eaeaf8-15f0-4835-9a79-7ce0737a41ab",
+            "gym_uuid": "6c0b641f-2cf0-4903-a901-701e7be5527c",
+            "name": "HW FR Kilter Board",
+            "product_name": "Kilter Board Homewall",
+            "product_layout_uuid": "25",
+            "is_adjustable": 1,
+            "min_angle": 15,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": null,
+            "accumulated_hold_set_value": 15,
+            "is_listed": 1,
+            "created_at": "2026-12-02 16:08:44.465575Z"
+          }
+        ],
+        "title": "Aisle 19",
+        "description": "Kilter Board at Aisle 19",
+        "marker-color": "#ED1D24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4528593288364,
+          37.712234131726106
         ]
       }
     },
