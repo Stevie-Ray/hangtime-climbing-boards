@@ -104073,6 +104073,66 @@
     },
     {
       "type": "Feature",
+      "id": 315236,
+      "properties": {
+        "id": 315236,
+        "username": "zebra_climbing",
+        "latitude": 34.2158,
+        "longitude": 108.99336,
+        "title": "斑马攀岩 曲江龙湖天街店 Zebra Climbing Qujiang",
+        "description": "Tension Board at 斑马攀岩 曲江龙湖天街店 Zebra Climbing Qujiang",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.99336,
+          34.2158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 315245,
+      "properties": {
+        "id": 315245,
+        "username": "kletterhalle_winterthur",
+        "latitude": 47.488984,
+        "longitude": 8.704416,
+        "title": "6aplus Kletterhalle Winterthur",
+        "description": "Tension Board at 6aplus Kletterhalle Winterthur",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.704416,
+          47.488984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 315252,
+      "properties": {
+        "id": 315252,
+        "username": "up.climbing.stkilda",
+        "latitude": -37.869845,
+        "longitude": 144.994395,
+        "title": "UP Climbing",
+        "description": "Tension Board at UP Climbing",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.994395,
+          -37.869845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": 50,
       "properties": {
         "id": 50,

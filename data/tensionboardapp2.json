@@ -2960,6 +2960,27 @@
       "name": "Urban Playground Climbing",
       "latitude": 13.73632,
       "longitude": 100.576451
+    },
+    {
+      "id": 315236,
+      "username": "zebra_climbing",
+      "name": "斑马攀岩 曲江龙湖天街店 Zebra Climbing Qujiang",
+      "latitude": 34.2158,
+      "longitude": 108.99336
+    },
+    {
+      "id": 315245,
+      "username": "kletterhalle_winterthur",
+      "name": "6aplus Kletterhalle Winterthur",
+      "latitude": 47.488984,
+      "longitude": 8.704416
+    },
+    {
+      "id": 315252,
+      "username": "up.climbing.stkilda",
+      "name": "UP Climbing",
+      "latitude": -37.869845,
+      "longitude": 144.994395
     }
   ]
 }
