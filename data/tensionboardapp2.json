@@ -2981,6 +2981,27 @@
       "name": "UP Climbing",
       "latitude": -37.869845,
       "longitude": 144.994395
+    },
+    {
+      "id": 316701,
+      "username": "rock_xiii_gaoxin",
+      "name": "岩十三攀岩 高新店 Rock XIII Climbing",
+      "latitude": 34.21914,
+      "longitude": 108.894244
+    },
+    {
+      "id": 316706,
+      "username": "rock_hour_guangzhou",
+      "name": "Rock Hour Guangzhou Yanshi Climbing",
+      "latitude": 23.107645,
+      "longitude": 113.339998
+    },
+    {
+      "id": 316713,
+      "username": "black_pine_climbing",
+      "name": "Black Pine Climbing 黑松攀岩",
+      "latitude": 23.0972,
+      "longitude": 113.3827
     }
   ]
 }
