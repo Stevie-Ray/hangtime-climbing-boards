@@ -36649,6 +36649,54 @@
     },
     {
       "type": "Feature",
+      "id": "eac9032f-8b5f-410d-aacd-65bbe560d7c7",
+      "properties": {
+        "id": "eac9032f-8b5f-410d-aacd-65bbe560d7c7",
+        "gym_uuid": "eac9032f-8b5f-410d-aacd-65bbe560d7c7",
+        "address": "218 S Glover Street",
+        "city": "Twisp",
+        "country": "USA",
+        "countryCode": null,
+        "postal_code": "98856",
+        "latitude": 48.36393756951472,
+        "longitude": -120.12099071541459,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "cb1b2b1f-9ebc-4117-b60d-5e61445f5547",
+            "wall_uuid": "cb1b2b1f-9ebc-4117-b60d-5e61445f5547",
+            "gym_uuid": "eac9032f-8b5f-410d-aacd-65bbe560d7c7",
+            "name": "OG Kilter Board",
+            "product_name": "Kilter Board Original",
+            "product_layout_uuid": "10",
+            "is_adjustable": 1,
+            "min_angle": 0,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": "K000079",
+            "accumulated_hold_set_value": 3,
+            "is_listed": 1,
+            "created_at": "2026-12-08 20:01:41.861988Z"
+          }
+        ],
+        "title": "Methow Spires",
+        "description": "Kilter Board at Methow Spires",
+        "marker-color": "#ED1D24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.12099071541459,
+          48.36393756951472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "169872",
       "properties": {
         "id": "169872",
@@ -103533,8 +103581,8 @@
         "username": "rock_hour_guangzhou",
         "latitude": 23.107645,
         "longitude": 113.339998,
-        "title": "Rock Hour Guangzhou Yanshi Climbing",
-        "description": "Tension Board at Rock Hour Guangzhou Yanshi Climbing",
+        "title": "岩时攀岩啤酒厂 ROCKHOUR",
+        "description": "Tension Board at 岩时攀岩啤酒厂 ROCKHOUR",
         "marker-color": "#000000"
       },
       "geometry": {
@@ -103562,6 +103610,66 @@
         "coordinates": [
           113.3827,
           23.0972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 316991,
+      "properties": {
+        "id": 316991,
+        "username": "centralnyosrodeksportu",
+        "latitude": 54.03909,
+        "longitude": 21.741542,
+        "title": "COS OPO Giżycko",
+        "description": "Tension Board at COS OPO Giżycko",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.741542,
+          54.03909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 317168,
+      "properties": {
+        "id": 317168,
+        "username": "boulderhalenergiehaven",
+        "latitude": 52.100166,
+        "longitude": 5.07093,
+        "title": "Boulderhal Energiehaven",
+        "description": "Tension Board at Boulderhal Energiehaven",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.07093,
+          52.100166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 317170,
+      "properties": {
+        "id": 317170,
+        "username": "voio_inc",
+        "latitude": 37.78902,
+        "longitude": -122.394329,
+        "title": "Voio",
+        "description": "Tension Board at Voio",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.394329,
+          37.78902
         ]
       }
     },

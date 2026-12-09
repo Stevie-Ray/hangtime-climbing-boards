@@ -2992,7 +2992,7 @@
     {
       "id": 316706,
       "username": "rock_hour_guangzhou",
-      "name": "Rock Hour Guangzhou Yanshi Climbing",
+      "name": "岩时攀岩啤酒厂 ROCKHOUR",
       "latitude": 23.107645,
       "longitude": 113.339998
     },
@@ -3002,6 +3002,27 @@
       "name": "Black Pine Climbing 黑松攀岩",
       "latitude": 23.0972,
       "longitude": 113.3827
+    },
+    {
+      "id": 316991,
+      "username": "centralnyosrodeksportu",
+      "name": "COS OPO Giżycko",
+      "latitude": 54.03909,
+      "longitude": 21.741542
+    },
+    {
+      "id": 317168,
+      "username": "boulderhalenergiehaven",
+      "name": "Boulderhal Energiehaven",
+      "latitude": 52.100166,
+      "longitude": 5.07093
+    },
+    {
+      "id": 317170,
+      "username": "voio_inc",
+      "name": "Voio",
+      "latitude": 37.78902,
+      "longitude": -122.394329
     }
   ]
 }

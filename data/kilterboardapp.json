@@ -25913,6 +25913,41 @@
       ]
     },
     {
+      "id": "eac9032f-8b5f-410d-aacd-65bbe560d7c7",
+      "gym_uuid": "eac9032f-8b5f-410d-aacd-65bbe560d7c7",
+      "name": "Methow Spires",
+      "address": "218 S Glover Street",
+      "city": "Twisp",
+      "country": "USA",
+      "countryCode": null,
+      "postal_code": "98856",
+      "latitude": 48.36393756951472,
+      "longitude": -120.12099071541459,
+      "gym_logo": null,
+      "banner_logo": null,
+      "instagram_username": null,
+      "is_listed": null,
+      "walls": [
+        {
+          "id": "cb1b2b1f-9ebc-4117-b60d-5e61445f5547",
+          "wall_uuid": "cb1b2b1f-9ebc-4117-b60d-5e61445f5547",
+          "gym_uuid": "eac9032f-8b5f-410d-aacd-65bbe560d7c7",
+          "name": "OG Kilter Board",
+          "product_name": "Kilter Board Original",
+          "product_layout_uuid": "10",
+          "is_adjustable": 1,
+          "min_angle": 0,
+          "max_angle": 70,
+          "angle_increments": 5,
+          "angle": 40,
+          "serial_number": "K000079",
+          "accumulated_hold_set_value": 3,
+          "is_listed": 1,
+          "created_at": "2026-12-08 20:01:41.861988Z"
+        }
+      ]
+    },
+    {
       "id": "169872",
       "gym_uuid": "169872",
       "name": "MetroROCK Essex",
