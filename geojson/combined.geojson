@@ -31803,6 +31803,54 @@
     },
     {
       "type": "Feature",
+      "id": "60aca936-db8e-4a3c-9c95-2d81b8dce938",
+      "properties": {
+        "id": "60aca936-db8e-4a3c-9c95-2d81b8dce938",
+        "gym_uuid": "60aca936-db8e-4a3c-9c95-2d81b8dce938",
+        "address": "9437 Coppertop Loop NE",
+        "city": "Bainbridge Island",
+        "country": "USA",
+        "countryCode": null,
+        "postal_code": "98110",
+        "latitude": 47.649020623469255,
+        "longitude": -122.52395336441795,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "27269132-ee6e-43b2-af51-1a87c392f877",
+            "wall_uuid": "27269132-ee6e-43b2-af51-1a87c392f877",
+            "gym_uuid": "60aca936-db8e-4a3c-9c95-2d81b8dce938",
+            "name": "OG Kilter Board",
+            "product_name": "Kilter Board Original",
+            "product_layout_uuid": "10",
+            "is_adjustable": 1,
+            "min_angle": 0,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": "K000241",
+            "accumulated_hold_set_value": 3,
+            "is_listed": 1,
+            "created_at": "2026-12-10 19:22:43.545697Z"
+          }
+        ],
+        "title": "Insight Climbing & Movement",
+        "description": "Kilter Board at Insight Climbing & Movement",
+        "marker-color": "#ED1D24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.52395336441795,
+          47.649020623469255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "618982",
       "properties": {
         "id": "618982",
@@ -35842,6 +35890,54 @@
         "coordinates": [
           10.83776,
           59.89262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "b6c9f009-ce3f-43d1-8856-db79c3de5b57",
+      "properties": {
+        "id": "b6c9f009-ce3f-43d1-8856-db79c3de5b57",
+        "gym_uuid": "b6c9f009-ce3f-43d1-8856-db79c3de5b57",
+        "address": "2250 rue Demers",
+        "city": "Drummondville",
+        "country": "CA",
+        "countryCode": null,
+        "postal_code": "J2B 0L1",
+        "latitude": 45.874981489579824,
+        "longitude": -72.48238017791031,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "012cb682-3e8a-401d-8386-0e8faae5a3f3",
+            "wall_uuid": "012cb682-3e8a-401d-8386-0e8faae5a3f3",
+            "gym_uuid": "b6c9f009-ce3f-43d1-8856-db79c3de5b57",
+            "name": "OG Kilter Board",
+            "product_name": "Kilter Board Original",
+            "product_layout_uuid": "10",
+            "is_adjustable": 1,
+            "min_angle": 0,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": "K000520",
+            "accumulated_hold_set_value": 3,
+            "is_listed": 1,
+            "created_at": "2026-12-10 19:17:01.058116Z"
+          }
+        ],
+        "title": "L’Escarpé",
+        "description": "Kilter Board at L’Escarpé",
+        "marker-color": "#ED1D24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.48238017791031,
+          45.874981489579824
         ]
       }
     },
@@ -103670,6 +103766,26 @@
         "coordinates": [
           -122.394329,
           37.78902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 317535,
+      "properties": {
+        "id": 317535,
+        "username": "klatreverket_torshov",
+        "latitude": 59.934827,
+        "longitude": 10.759507,
+        "title": "Klatreverket Torshov",
+        "description": "Tension Board at Klatreverket Torshov",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.759507,
+          59.934827
         ]
       }
     },

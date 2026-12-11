@@ -7776,6 +7776,24 @@
           37.78902
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 317535,
+      "properties": {
+        "id": 317535,
+        "username": "klatreverket_torshov",
+        "name": "Klatreverket Torshov",
+        "latitude": 59.934827,
+        "longitude": 10.759507
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.759507,
+          59.934827
+        ]
+      }
     }
   ]
 }

@@ -3023,6 +3023,13 @@
       "name": "Voio",
       "latitude": 37.78902,
       "longitude": -122.394329
+    },
+    {
+      "id": 317535,
+      "username": "klatreverket_torshov",
+      "name": "Klatreverket Torshov",
+      "latitude": 59.934827,
+      "longitude": 10.759507
     }
   ]
 }
