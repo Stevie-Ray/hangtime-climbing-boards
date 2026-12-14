@@ -103791,6 +103791,26 @@
     },
     {
       "type": "Feature",
+      "id": 318449,
+      "properties": {
+        "id": 318449,
+        "username": "afc_shillington",
+        "latitude": 40.304799,
+        "longitude": -75.980465,
+        "title": "AFC Performance Fitness Center Shillington",
+        "description": "Tension Board at AFC Performance Fitness Center Shillington",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.980465,
+          40.304799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": 50,
       "properties": {
         "id": 50,

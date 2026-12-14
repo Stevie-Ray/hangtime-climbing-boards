@@ -7794,6 +7794,24 @@
           59.934827
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 318449,
+      "properties": {
+        "id": 318449,
+        "username": "afc_shillington",
+        "name": "AFC Performance Fitness Center Shillington",
+        "latitude": 40.304799,
+        "longitude": -75.980465
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.980465,
+          40.304799
+        ]
+      }
     }
   ]
 }
