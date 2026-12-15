@@ -4653,41 +4653,6 @@
       ]
     },
     {
-      "id": "698913",
-      "gym_uuid": "698913",
-      "name": "Bloc Climbing Centre",
-      "address": "2 New Gatton Rd",
-      "city": "Bristol",
-      "country": "UK",
-      "countryCode": null,
-      "postal_code": "BS2 9SH",
-      "latitude": 51.46842,
-      "longitude": -2.57022,
-      "gym_logo": null,
-      "banner_logo": null,
-      "instagram_username": null,
-      "is_listed": null,
-      "walls": [
-        {
-          "id": "9d07a36e-75a3-4da8-955c-5011b30857b3",
-          "wall_uuid": "9d07a36e-75a3-4da8-955c-5011b30857b3",
-          "gym_uuid": "698913",
-          "name": "Kilter Board",
-          "product_name": "Kilter Board Original",
-          "product_layout_uuid": "28",
-          "is_adjustable": 0,
-          "min_angle": null,
-          "max_angle": null,
-          "angle_increments": null,
-          "angle": 40,
-          "serial_number": "752020",
-          "accumulated_hold_set_value": 3,
-          "is_listed": 1,
-          "created_at": "2025-05-14 22:50:52.100096Z"
-        }
-      ]
-    },
-    {
       "id": "317303",
       "gym_uuid": "317303",
       "name": "Bloc District Barcelona",
@@ -14830,6 +14795,41 @@
       ]
     },
     {
+      "id": "be0121c5-db20-4155-9125-274728c972cc",
+      "gym_uuid": "be0121c5-db20-4155-9125-274728c972cc",
+      "name": "DAV Kletterzentrum Stuttgart",
+      "address": "Friedrich-Strobel-Weg 3",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "countryCode": null,
+      "postal_code": "70597",
+      "latitude": 48.74964725553589,
+      "longitude": 9.187865286508078,
+      "gym_logo": null,
+      "banner_logo": null,
+      "instagram_username": null,
+      "is_listed": null,
+      "walls": [
+        {
+          "id": "db093c7e-69f4-4de2-a7a9-fce1fda57b0e",
+          "wall_uuid": "db093c7e-69f4-4de2-a7a9-fce1fda57b0e",
+          "gym_uuid": "be0121c5-db20-4155-9125-274728c972cc",
+          "name": "OG Kilter Board",
+          "product_name": "Kilter Board Original",
+          "product_layout_uuid": "10",
+          "is_adjustable": 1,
+          "min_angle": 10,
+          "max_angle": 70,
+          "angle_increments": 5,
+          "angle": 40,
+          "serial_number": "K000494",
+          "accumulated_hold_set_value": 3,
+          "is_listed": 1,
+          "created_at": "2026-12-14 16:20:22.856509Z"
+        }
+      ]
+    },
+    {
       "id": "580256",
       "gym_uuid": "580256",
       "name": "DAV Kletterzentrum Wupperwände",
@@ -16156,6 +16156,41 @@
           "accumulated_hold_set_value": 3,
           "is_listed": 1,
           "created_at": "2022-06-01 20:48:07.955678Z"
+        }
+      ]
+    },
+    {
+      "id": "4db2bd3f-ebaf-42e1-a16b-5c1205860b08",
+      "gym_uuid": "4db2bd3f-ebaf-42e1-a16b-5c1205860b08",
+      "name": "Egersund klatre- og Tindeklubb",
+      "address": "Husabøveien 26",
+      "city": "Egersund",
+      "country": "NO",
+      "countryCode": null,
+      "postal_code": "4371",
+      "latitude": null,
+      "longitude": null,
+      "gym_logo": null,
+      "banner_logo": null,
+      "instagram_username": null,
+      "is_listed": null,
+      "walls": [
+        {
+          "id": "6256719e-29c5-40e5-91a0-831bd9fa39a8",
+          "wall_uuid": "6256719e-29c5-40e5-91a0-831bd9fa39a8",
+          "gym_uuid": "4db2bd3f-ebaf-42e1-a16b-5c1205860b08",
+          "name": "OG Kilter Board",
+          "product_name": "Kilter Board Original",
+          "product_layout_uuid": "10",
+          "is_adjustable": 1,
+          "min_angle": 0,
+          "max_angle": 70,
+          "angle_increments": 5,
+          "angle": 40,
+          "serial_number": "#751283",
+          "accumulated_hold_set_value": 3,
+          "is_listed": 1,
+          "created_at": "2026-12-15 16:31:36.366667Z"
         }
       ]
     },
@@ -18026,6 +18061,41 @@
           "accumulated_hold_set_value": 3,
           "is_listed": 1,
           "created_at": "2022-07-15 20:16:57.663788Z"
+        }
+      ]
+    },
+    {
+      "id": "698913",
+      "gym_uuid": "698913",
+      "name": "Flashpoint Easton",
+      "address": "2 New Gatton Rd",
+      "city": "Bristol",
+      "country": "UK",
+      "countryCode": null,
+      "postal_code": "BS2 9SH",
+      "latitude": 51.46842,
+      "longitude": -2.57022,
+      "gym_logo": null,
+      "banner_logo": null,
+      "instagram_username": null,
+      "is_listed": null,
+      "walls": [
+        {
+          "id": "9d07a36e-75a3-4da8-955c-5011b30857b3",
+          "wall_uuid": "9d07a36e-75a3-4da8-955c-5011b30857b3",
+          "gym_uuid": "698913",
+          "name": "Kilter Board",
+          "product_name": "Kilter Board Original",
+          "product_layout_uuid": "28",
+          "is_adjustable": 0,
+          "min_angle": null,
+          "max_angle": null,
+          "angle_increments": null,
+          "angle": 40,
+          "serial_number": "752020",
+          "accumulated_hold_set_value": 3,
+          "is_listed": 1,
+          "created_at": "2025-05-14 22:50:52.100096Z"
         }
       ]
     },
