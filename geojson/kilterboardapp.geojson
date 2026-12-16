@@ -21123,6 +21123,52 @@
     },
     {
       "type": "Feature",
+      "id": "4db2bd3f-ebaf-42e1-a16b-5c1205860b08",
+      "properties": {
+        "id": "4db2bd3f-ebaf-42e1-a16b-5c1205860b08",
+        "gym_uuid": "4db2bd3f-ebaf-42e1-a16b-5c1205860b08",
+        "name": "Egersund klatre- og Tindeklubb",
+        "address": "Husabøveien 26",
+        "city": "Egersund",
+        "country": "NO",
+        "countryCode": null,
+        "postal_code": "4371",
+        "latitude": 58.44485509955308,
+        "longitude": 6.000886093253812,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "6256719e-29c5-40e5-91a0-831bd9fa39a8",
+            "wall_uuid": "6256719e-29c5-40e5-91a0-831bd9fa39a8",
+            "gym_uuid": "4db2bd3f-ebaf-42e1-a16b-5c1205860b08",
+            "name": "OG Kilter Board",
+            "product_name": "Kilter Board Original",
+            "product_layout_uuid": "10",
+            "is_adjustable": 1,
+            "min_angle": 0,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": "#751283",
+            "accumulated_hold_set_value": 3,
+            "is_listed": 1,
+            "created_at": "2026-12-15 16:31:36.366667Z"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.000886093253812,
+          58.44485509955308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "a47e7bae-f81e-402f-9cc8-cb55af02f20c",
       "properties": {
         "id": "a47e7bae-f81e-402f-9cc8-cb55af02f20c",
