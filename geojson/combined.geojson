@@ -31923,7 +31923,7 @@
             "product_name": "Kilter Board Original",
             "product_layout_uuid": "10",
             "is_adjustable": 1,
-            "min_angle": 0,
+            "min_angle": 10,
             "max_angle": 70,
             "angle_increments": 5,
             "angle": 40,
