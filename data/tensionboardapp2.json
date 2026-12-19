@@ -3037,6 +3037,13 @@
       "name": "AFC Performance Fitness Center Shillington",
       "latitude": 40.304799,
       "longitude": -75.980465
+    },
+    {
+      "id": 319910,
+      "username": "fliegerhalle",
+      "name": "Fliegerhalle-Klettern und Boldern",
+      "latitude": 52.251551,
+      "longitude": 10.503026
     }
   ]
 }

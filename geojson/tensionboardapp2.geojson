@@ -7812,6 +7812,24 @@
           40.304799
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 319910,
+      "properties": {
+        "id": 319910,
+        "username": "fliegerhalle",
+        "name": "Fliegerhalle-Klettern und Boldern",
+        "latitude": 52.251551,
+        "longitude": 10.503026
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.503026,
+          52.251551
+        ]
+      }
     }
   ]
 }
