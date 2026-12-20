@@ -103876,6 +103876,26 @@
     },
     {
       "type": "Feature",
+      "id": 318957,
+      "properties": {
+        "id": 318957,
+        "username": "blockhelden.erlangen",
+        "latitude": 49.630518,
+        "longitude": 11.011488,
+        "title": "BLOCKHELDEN Erlangen",
+        "description": "Tension Board at BLOCKHELDEN Erlangen",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.011488,
+          49.630518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": 319910,
       "properties": {
         "id": 319910,
