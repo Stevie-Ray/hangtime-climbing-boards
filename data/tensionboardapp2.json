@@ -3051,6 +3051,13 @@
       "name": "Fliegerhalle-Klettern und Boldern",
       "latitude": 52.251551,
       "longitude": 10.503026
+    },
+    {
+      "id": 320591,
+      "username": "blokka.boulder",
+      "name": "Blokka Boulder",
+      "latitude": 42.709919,
+      "longitude": 23.314377
     }
   ]
 }

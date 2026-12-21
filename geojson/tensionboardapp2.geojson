@@ -7848,6 +7848,24 @@
           52.251551
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 320591,
+      "properties": {
+        "id": 320591,
+        "username": "blokka.boulder",
+        "name": "Blokka Boulder",
+        "latitude": 42.709919,
+        "longitude": 23.314377
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.314377,
+          42.709919
+        ]
+      }
     }
   ]
 }

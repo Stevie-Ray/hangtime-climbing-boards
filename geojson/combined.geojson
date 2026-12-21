@@ -103916,6 +103916,26 @@
     },
     {
       "type": "Feature",
+      "id": 320591,
+      "properties": {
+        "id": 320591,
+        "username": "blokka.boulder",
+        "latitude": 42.709919,
+        "longitude": 23.314377,
+        "title": "Blokka Boulder",
+        "description": "Tension Board at Blokka Boulder",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.314377,
+          42.709919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": 50,
       "properties": {
         "id": 50,
