@@ -7866,6 +7866,24 @@
           42.709919
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 320904,
+      "properties": {
+        "id": 320904,
+        "username": "dcboulderingproject_ch",
+        "name": "DC Bouldering Project Columbia Heights",
+        "latitude": 38.928874,
+        "longitude": -77.034118
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.034118,
+          38.928874
+        ]
+      }
     }
   ]
 }

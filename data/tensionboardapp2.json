@@ -3058,6 +3058,13 @@
       "name": "Blokka Boulder",
       "latitude": 42.709919,
       "longitude": 23.314377
+    },
+    {
+      "id": 320904,
+      "username": "dcboulderingproject_ch",
+      "name": "DC Bouldering Project Columbia Heights",
+      "latitude": 38.928874,
+      "longitude": -77.034118
     }
   ]
 }

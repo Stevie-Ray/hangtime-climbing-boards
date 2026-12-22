@@ -10918,6 +10918,52 @@
     },
     {
       "type": "Feature",
+      "id": "2e88f2a5-1462-4d34-8ce8-08c81b3c1ddb",
+      "properties": {
+        "id": "2e88f2a5-1462-4d34-8ce8-08c81b3c1ddb",
+        "gym_uuid": "2e88f2a5-1462-4d34-8ce8-08c81b3c1ddb",
+        "name": "Bouldering Gym Vortex (ボルダリングジム ボルテックス)",
+        "address": "2 Chome-6-2 Yakumo",
+        "city": "Kasama, Ibaraki",
+        "country": "JP",
+        "countryCode": null,
+        "postal_code": "309-1736,",
+        "latitude": 36.348314033130876,
+        "longitude": 140.30299289815346,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "76f5fcde-1d17-4b57-8977-1ce38daa7fff",
+            "wall_uuid": "76f5fcde-1d17-4b57-8977-1ce38daa7fff",
+            "gym_uuid": "2e88f2a5-1462-4d34-8ce8-08c81b3c1ddb",
+            "name": "HW Kilter Board FR",
+            "product_name": "Kilter Board Homewall",
+            "product_layout_uuid": "23",
+            "is_adjustable": 1,
+            "min_angle": 0,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": null,
+            "accumulated_hold_set_value": 15,
+            "is_listed": 1,
+            "created_at": "2026-12-21 16:59:37.293761Z"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.30299289815346,
+          36.348314033130876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "304565",
       "properties": {
         "id": "304565",
@@ -34791,6 +34837,52 @@
         "coordinates": [
           -111.8732246779946,
           40.757291020886484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "318ac0d6-cc9c-44b6-8e40-afb67f5e838e",
+      "properties": {
+        "id": "318ac0d6-cc9c-44b6-8e40-afb67f5e838e",
+        "gym_uuid": "318ac0d6-cc9c-44b6-8e40-afb67f5e838e",
+        "name": "Momentum Naperville",
+        "address": "2639 Aurora Ave",
+        "city": "Naperville",
+        "country": "USA",
+        "countryCode": null,
+        "postal_code": "60540",
+        "latitude": 41.76468565011392,
+        "longitude": -88.19892602023587,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "d890b888-98d0-46f9-b21d-25360914c6c1",
+            "wall_uuid": "d890b888-98d0-46f9-b21d-25360914c6c1",
+            "gym_uuid": "318ac0d6-cc9c-44b6-8e40-afb67f5e838e",
+            "name": "OG Kilter Board",
+            "product_name": "Kilter Board Original",
+            "product_layout_uuid": "10",
+            "is_adjustable": 1,
+            "min_angle": 0,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": "K000663",
+            "accumulated_hold_set_value": 3,
+            "is_listed": 1,
+            "created_at": "2026-12-21 17:04:59.707258Z"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.19892602023587,
+          41.76468565011392
         ]
       }
     },
