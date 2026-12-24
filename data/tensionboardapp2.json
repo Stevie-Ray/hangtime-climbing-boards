@@ -3065,6 +3065,13 @@
       "name": "DC Bouldering Project Columbia Heights",
       "latitude": 38.928874,
       "longitude": -77.034118
+    },
+    {
+      "id": 321476,
+      "username": "k2_climbing_gym",
+      "name": "K2 攀岩馆",
+      "latitude": 23.06,
+      "longitude": 113.14
     }
   ]
 }

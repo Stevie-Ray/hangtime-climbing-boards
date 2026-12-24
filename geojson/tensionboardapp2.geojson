@@ -7884,6 +7884,24 @@
           38.928874
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 321476,
+      "properties": {
+        "id": 321476,
+        "username": "k2_climbing_gym",
+        "name": "K2 攀岩馆",
+        "latitude": 23.06,
+        "longitude": 113.14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.14,
+          23.06
+        ]
+      }
     }
   ]
 }
