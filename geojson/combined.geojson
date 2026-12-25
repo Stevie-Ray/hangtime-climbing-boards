@@ -104120,6 +104120,46 @@
     },
     {
       "type": "Feature",
+      "id": 321731,
+      "properties": {
+        "id": 321731,
+        "username": "anhalt_climbing",
+        "latitude": 43.9748,
+        "longitude": -91.3079,
+        "title": "Anhalt Climbing",
+        "description": "Tension Board at Anhalt Climbing",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.3079,
+          43.9748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 321734,
+      "properties": {
+        "id": 321734,
+        "username": "thefront_s_main",
+        "latitude": 40.68151,
+        "longitude": -111.891432,
+        "title": "The Front Climbing Club S Main",
+        "description": "Tension Board at The Front Climbing Club S Main",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.891432,
+          40.68151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": 50,
       "properties": {
         "id": 50,

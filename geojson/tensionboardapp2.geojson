@@ -7902,6 +7902,42 @@
           23.06
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 321731,
+      "properties": {
+        "id": 321731,
+        "username": "anhalt_climbing",
+        "name": "Anhalt Climbing",
+        "latitude": 43.9748,
+        "longitude": -91.3079
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.3079,
+          43.9748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 321734,
+      "properties": {
+        "id": 321734,
+        "username": "thefront_s_main",
+        "name": "The Front Climbing Club S Main",
+        "latitude": 40.68151,
+        "longitude": -111.891432
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.891432,
+          40.68151
+        ]
+      }
     }
   ]
 }

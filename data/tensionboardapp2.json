@@ -3072,6 +3072,20 @@
       "name": "K2 攀岩馆",
       "latitude": 23.06,
       "longitude": 113.14
+    },
+    {
+      "id": 321731,
+      "username": "anhalt_climbing",
+      "name": "Anhalt Climbing",
+      "latitude": 43.9748,
+      "longitude": -91.3079
+    },
+    {
+      "id": 321734,
+      "username": "thefront_s_main",
+      "name": "The Front Climbing Club S Main",
+      "latitude": 40.68151,
+      "longitude": -111.891432
     }
   ]
 }
