@@ -104160,6 +104160,66 @@
     },
     {
       "type": "Feature",
+      "id": 322187,
+      "properties": {
+        "id": 322187,
+        "username": "b4_boulderhalle",
+        "latitude": 49.675959,
+        "longitude": 12.17227,
+        "title": "B4 Boulderhalle",
+        "description": "Tension Board at B4 Boulderhalle",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.17227,
+          49.675959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 322189,
+      "properties": {
+        "id": 322189,
+        "username": "rock_hour_shanghai",
+        "latitude": 31.13,
+        "longitude": 121.36,
+        "title": "岩时攀岩上海维璟印象城店 ROCKHOUR Shanghai",
+        "description": "Tension Board at 岩时攀岩上海维璟印象城店 ROCKHOUR Shanghai",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.36,
+          31.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 322190,
+      "properties": {
+        "id": 322190,
+        "username": "momentum_naperville",
+        "latitude": 41.764566,
+        "longitude": -88.198964,
+        "title": "Momentum Indoor Climbing Naperville",
+        "description": "Tension Board at Momentum Indoor Climbing Naperville",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.198964,
+          41.764566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": 50,
       "properties": {
         "id": 50,

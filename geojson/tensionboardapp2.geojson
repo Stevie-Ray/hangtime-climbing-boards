@@ -7938,6 +7938,60 @@
           40.68151
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 322187,
+      "properties": {
+        "id": 322187,
+        "username": "b4_boulderhalle",
+        "name": "B4 Boulderhalle",
+        "latitude": 49.675959,
+        "longitude": 12.17227
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.17227,
+          49.675959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 322189,
+      "properties": {
+        "id": 322189,
+        "username": "rock_hour_shanghai",
+        "name": "岩时攀岩上海维璟印象城店 ROCKHOUR Shanghai",
+        "latitude": 31.13,
+        "longitude": 121.36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.36,
+          31.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 322190,
+      "properties": {
+        "id": 322190,
+        "username": "momentum_naperville",
+        "name": "Momentum Indoor Climbing Naperville",
+        "latitude": 41.764566,
+        "longitude": -88.198964
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.198964,
+          41.764566
+        ]
+      }
     }
   ]
 }
