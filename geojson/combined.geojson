@@ -104220,6 +104220,26 @@
     },
     {
       "type": "Feature",
+      "id": 323716,
+      "properties": {
+        "id": 323716,
+        "username": "chill_mountain",
+        "latitude": 23.0553,
+        "longitude": 113.2951,
+        "title": "Chill Mountain 丘山攀岩广州大仓店",
+        "description": "Tension Board at Chill Mountain 丘山攀岩广州大仓店",
+        "marker-color": "#000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2951,
+          23.0553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": 50,
       "properties": {
         "id": 50,

@@ -7992,6 +7992,24 @@
           41.764566
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": 323716,
+      "properties": {
+        "id": 323716,
+        "username": "chill_mountain",
+        "name": "Chill Mountain 丘山攀岩广州大仓店",
+        "latitude": 23.0553,
+        "longitude": 113.2951
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2951,
+          23.0553
+        ]
+      }
     }
   ]
 }
