@@ -11010,6 +11010,52 @@
     },
     {
       "type": "Feature",
+      "id": "630e5706-5af7-4040-96f4-7dfd4db0f036",
+      "properties": {
+        "id": "630e5706-5af7-4040-96f4-7dfd4db0f036",
+        "gym_uuid": "630e5706-5af7-4040-96f4-7dfd4db0f036",
+        "name": "Bouldering Gym　VORTEX　ボルダリングジム　ボルテックス",
+        "address": "該当なし",
+        "city": "Kasama-shi　笠間市",
+        "country": "Japan",
+        "countryCode": null,
+        "postal_code": "309-1736",
+        "latitude": 36.34829675050247,
+        "longitude": 140.303068,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "f4322204-4e8c-4e1e-9080-c5d110049565",
+            "wall_uuid": "f4322204-4e8c-4e1e-9080-c5d110049565",
+            "gym_uuid": "630e5706-5af7-4040-96f4-7dfd4db0f036",
+            "name": "OG Kilter Board",
+            "product_name": "Kilter Board Original",
+            "product_layout_uuid": "8",
+            "is_adjustable": 1,
+            "min_angle": 0,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": "k000745",
+            "accumulated_hold_set_value": 3,
+            "is_listed": 1,
+            "created_at": "2027-01-01 19:33:21.580887Z"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.303068,
+          36.34829675050247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "156288",
       "properties": {
         "id": "156288",
@@ -41834,6 +41880,52 @@
         "coordinates": [
           11.38090826697463,
           47.26366841808934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "f7232847-a0a2-4f57-a3eb-9559cf62b211",
+      "properties": {
+        "id": "f7232847-a0a2-4f57-a3eb-9559cf62b211",
+        "gym_uuid": "f7232847-a0a2-4f57-a3eb-9559cf62b211",
+        "name": "SUAPS - Université Tours",
+        "address": "14 Avenue Monge",
+        "city": "Tours",
+        "country": "France",
+        "countryCode": null,
+        "postal_code": "37200",
+        "latitude": 47.35833405684718,
+        "longitude": 0.7026439865078743,
+        "gym_logo": null,
+        "banner_logo": null,
+        "instagram_username": null,
+        "is_listed": null,
+        "walls": [
+          {
+            "id": "44e0fe3e-109c-4f1c-81a2-4ab926463a78",
+            "wall_uuid": "44e0fe3e-109c-4f1c-81a2-4ab926463a78",
+            "gym_uuid": "f7232847-a0a2-4f57-a3eb-9559cf62b211",
+            "name": "OG Kilter Board",
+            "product_name": "Kilter Board Original",
+            "product_layout_uuid": "10",
+            "is_adjustable": 1,
+            "min_angle": 0,
+            "max_angle": 70,
+            "angle_increments": 5,
+            "angle": 40,
+            "serial_number": null,
+            "accumulated_hold_set_value": 3,
+            "is_listed": 1,
+            "created_at": "2027-01-01 19:12:06.198331Z"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.7026439865078743,
+          47.35833405684718
         ]
       }
     },
